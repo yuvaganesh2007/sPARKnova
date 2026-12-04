@@ -109,7 +109,7 @@ cd src
 Compile the project:
 
 ```bash
-g++ -std=c++14 main.cpp ParkingLot.cpp ParkingSpot.cpp Vehicle.cpp admin.cpp user.cpp -o ../sPARKnova.exe
+g++ -std=c++14 *.cpp -o ../sPARKnova.exe
 ```
 
 Run the application:
